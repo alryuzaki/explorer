@@ -1,0 +1,30 @@
+{
+  "name": "infokes-be",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^24.9.1",
+    "@vitest/coverage-v8": "^4.0.3",
+    "supertest": "^7.1.4",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.3"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.7.4",
+    "dotenv": "^17.2.3",
+    "hono": "^4.10.3",
+    "mysql2": "^3.15.3",
+    "zod": "^4.1.12"
+  },
+  "scripts": {
+    "dev": "bun --hot src/server.ts",
+    "start": "bun src/server.ts",
+    "test": "vitest run --coverage",
+    "test:watch": "vitest"
+  }
+}
